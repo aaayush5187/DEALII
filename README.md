@@ -31,9 +31,6 @@ This repository contains my assignments implemented using the **deal.II** finite
 │   │   ├── CA3_prob2 .h5
 │   │   ├── FEM3.h
 │   │   ├── Report.pdf
-│   │   ├── Screenshot 2024-11-15 at 6.39.36ΓÇ»PM.png
-│   │   ├── Screenshot 2024-11-15 at 6.56.03ΓÇ»PM.png
-│   │   ├── Screenshot 2024-11-15 at 6.57.21ΓÇ»PM.png
 │   │   └── main3.cc
 │   ├── Steady_State_Heat_Conduction
 │   │   ├── .DS_Store
