@@ -60,30 +60,4 @@ This repository contains my assignments implemented using the **deal.II** finite
         ├── Linear Elasticity
         ├── Steady_State_Heat_Conduction
         └── Transient_Heat_Conduction
-```
-
-## Build prerequisites
-- CMake ≥ 3.16
-- A C++ compiler with C++14 or later
-- deal.II installed and discoverable by CMake (e.g., `cmake -DDEAL_II_DIR=/path/to/dealii ..` if not auto-detected)
-
-## How to build & run (per assignment)
-Each assignment has its own `CMakeLists.txt`. Typical workflow:
-```bash
-cd <assignment_folder>
-mkdir build && cd build
-cmake -DDEAL_II_DIR=/path/to/dealii ..
-make -j
-./<executable-name>  # (see the build output or the CMake target name)
-```
-
-## Notes
-- If an assignment includes `.prm` input files, run the executable in the same folder or pass the parameter file path accordingly.
-- If deal.II is installed with Spack, Homebrew, or a module system, ensure the environment is loaded before configuring with CMake.
-
-## Contents (detected CMake projects)
-
-| Folder | Label (guess) | CMake | Example sources |
-|---|---|---|---|
-| `DEALII/1D_Linear_Elasticity` | 1D_Linear_Elasticity | ✅ | DEALII/1D_Linear_Elasticity/main1.cc |
-| `DEALII/Transient_Heat_Conduction` | Transient_Heat_Conduction | ✅ | DEALII/Transient_Heat_Conduction/main4.cc |
+`
