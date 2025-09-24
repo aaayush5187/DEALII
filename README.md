@@ -42,9 +42,6 @@ This repository contains my assignments implemented using the **deal.II** finite
 │   │   └── Report.pdf
 │   └── Transient_Heat_Conduction
 │       ├── .DS_Store
-│       ├── Alpha0_0
-│       ├── Alpha0_5
-│       ├── Alpha1_0
 │       ├── CMakeCache.txt
 │       ├── CMakeLists.txt
 │       ├── FEM4.h
